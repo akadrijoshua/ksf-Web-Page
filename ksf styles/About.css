@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#logo img{
+  width: 12rem;
+  height: 10rem;
+}
+
+#about h1{
+  font-size: 7rem;
+}
+
+.sub-image img{
+  width: 204vh;
+}
+
+{
+  background-image: url("../image/sub-image-removebg-preview.png");
+  width: 120px;
+  height: 100px;
+}
+
+
